@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.emrebaranarca.chroma",
+      "sha256_cert_fingerprints": [
+        "10:3C:DA:A5:22:F6:CC:07:A4:A6:87:6A:8F:42:5B:ED:5A:6B:7D:32:FB:64:A8:B7:DF:51:C4:AD:19:99:D6:C1"
+      ]
+    }
+  }
+]

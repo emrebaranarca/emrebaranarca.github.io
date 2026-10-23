@@ -33,6 +33,10 @@ a.outline:hover{border-color:var(--accent)}
 .arrow{font-family:var(--mono)}
 footer{padding:22px 24px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--faint);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </style>
+<script>
+  // Chroma universal links (/chroma/p/<id>) without the app: forward to the landing page.
+  (function(){ var m = location.pathname.match(/^\/chroma\/p\/([a-z0-9_]+)/); if (m) location.replace('https://emrebaranarca.github.io/chroma-content/go/?s=link&page=' + m[1]); })();
+</script>
 </head>
 <body>
 <div class="wrap">

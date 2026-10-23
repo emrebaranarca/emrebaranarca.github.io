@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["LX6X47X933.io.github.emrebaranarca.chroma"],
+        "components": [
+          { "/": "/chroma/p/*", "comment": "Chroma: open this page" },
+          { "/": "/chroma/open/*", "comment": "Chroma: open a shelf" }
+        ]
+      }
+    ]
+  }
+}
